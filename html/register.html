@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse</title>
+    <link rel="stylesheet" href="../css/styleinterfazregister.css">
+    <link rel="icon" href="../recursos/Icon Acme.jpeg">
+</head>
+
+<body>
+    <div class="divContainer">
+        <div class="divIzquierdoR">
+            <div class="registerCard">
+                <h2>Crear Cuenta</h2>
+
+                <label for="nombreYApellidos">Nombre y Apellidos</label>
+                <input type="text" id="nombreYApellidos" placeholder="Tu nombre completo" required>
+
+                <label for="nacimiento">Fecha de Nacimiento</label>
+                <input type="date" id="nacimiento" required>
+
+                <label for="correoElectronico">Correo Electrónico</label>
+                <input type="email" id="correoElectronico" placeholder="ejemplo@correo.com" required>
+
+                <label for="contraseña">Contraseña</label>
+                <input type="password" id="contraseña" placeholder="********" required>
+
+                <label for="confirmarContraseña">Confirmar Contraseña</label>
+                <input type="password" id="confirmarContraseña" placeholder="********" required>
+
+                <button onclick="registrar()">Registrarse</button>
+                <p class="login-link">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+            </div>
+        </div>
+
+        <div class="divDerechaR">
+            <img src="../recursos/login.jpg" alt="Registro Imagen">
+        </div>
+    </div>
+
+    <footer>
+        <p>Copyright © 2024 Acme. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../js/register.js"></script>
+</body>
+
+</html>

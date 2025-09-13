@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../recursos/Icon Acme.jpeg">
+</head>
+
+<body>
+  <div class="login-container">
+    <!-- Columna izquierda -->
+    <div class="login-left">
+      <div class="login-card">
+        <h3>Iniciar Sesión</h3>
+        <form onsubmit="login(); return false;">
+          <label for="correo">Correo Electrónico</label>
+          <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
+
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" placeholder="********" required>
+
+          <button type="submit" class="btn-login">Entrar</button>
+        </form>
+
+        <p class="register-link">
+          ¿No tienes cuenta?<br>
+          <a href="register.html">Regístrate aquí</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Columna derecha -->
+    <div class="login-right">
+      <img src="../recursos/login.jpg" alt="Login">
+      <div class="overlay"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2024 Acme. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="../js/login.js"></script>
+</body>
+
+</html>

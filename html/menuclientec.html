@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Principal</title>
+  <link rel="stylesheet" href="../css/estilosindex.css">
+  <link rel="stylesheet" href="../css/estilosmenucorriente.css">
+  <link rel="icon" href="../recursos/Icon Acme.jpeg">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-nav">
+      <img src="../recursos/Icon Acme.jpeg" alt="Logo Acme" class="logo">
+      <nav class="nav-links">
+        <a href="#">Inicio</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Servicios</a>
+      </nav>
+    </div>
+
+    <!-- Menú perfil -->
+    <div class="profile-menu" id="profileMenu">
+      <img src="../recursos/perfil.png" alt="Perfil" class="profile-icon">
+      <div class="dropdown">
+        <a href="perfil.html">Ver perfil</a>
+        <a href="../index.html">Cerrar sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Imagen principal -->
+  <section class="hero">
+    <img src="../recursos/imagen principal (1).jpg" alt="Imagen principal">
+    <div class="hero-text">
+      <h1>Tu espacio financiero</h1>
+      <p>Gestiona tus cuentas, transacciones y mucho más.</p>
+    </div>
+  </section>
+
+  <!-- Opciones principales -->
+  <section class="menu-opciones">
+    <h2>Tus Opciones</h2>
+    <p>¿Qué deseas hacer?</p>
+  </section>
+
+  <!-- Primera fila de cards -->
+  <div class="cards">
+    <a href="gestiondecuentas.html" class="card">
+      <img src="../recursos/gestion de cuentas.png" alt="Gestión de cuentas">
+      <h3>Gestiona tus Cuentas</h3>
+      <p>Mira las cuentas que tienes registradas.</p>
+    </a>
+
+    <a href="gestiondetransacciones.html" class="card">
+      <img src="../recursos/gestion de transacciones.jpg" alt="Transacciones">
+      <h3>Gestiona tus Transacciones</h3>
+      <p>Lleva el control de tus transacciones fácilmente.</p>
+    </a>
+
+    <a href="gestiondealertas.html" class="card">
+      <img src="../recursos/alertas.png" alt="Alertas">
+      <h3>Crea Alertas</h3>
+      <p>Recibe recordatorios de pagos y eventos financieros.</p>
+    </a>
+  </div>
+
+  <!-- Segunda fila de cards -->
+  <div class="cards">
+    <a href="analisisdegastos.html" class="card">
+      <img src="../recursos/analisis de gastos 2.jpg" alt="Análisis de gastos">
+      <h3>Análisis de Gastos</h3>
+      <p>Visualiza tus gastos en gráficas de barras.</p>
+    </a>
+
+    <a href="gestordeacciones.html" class="card">
+      <img src="../recursos/e y e.jpg" alt="Gestor de acciones">
+      <h3>Gestor de Acciones</h3>
+      <p>Registra y organiza tus ingresos y egresos.</p>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <img src="../recursos/Icon Acme.jpeg" alt="Logo" class="footer-logo">
+      <nav class="footer-nav">
+        <a href="menuclientec.html">Inicio</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Servicios</a>
+      </nav>
+    </div>
+
+    <div class="social-icons">
+      <a href="http://facebook.com/"><img src="../recursos/facebook icon.jpg" alt="Facebook"></a>
+      <a href="https://www.instagram.com/"><img src="../recursos/instagram icon.jpg" alt="Instagram"></a>
+      <a href="https://co.linkedin.com/"><img src="../recursos/in icon.jpg" alt="LinkedIn"></a>
+      <a href="https://www.youtube.com/"><img src="../recursos/youtube icon.jpg" alt="YouTube"></a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 Acme. Todos los derechos reservados.</p>
+      <div>
+        <a href="#">Términos & Condiciones</a>
+        <a href="#">Política de Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // JS para menú perfil
+    const profileMenu = document.getElementById("profileMenu");
+    const profileIcon = profileMenu.querySelector(".profile-icon");
+
+    profileIcon.addEventListener("click", () => {
+      profileMenu.classList.toggle("active");
+    });
+
+    // Cerrar menú si se hace click fuera
+    document.addEventListener("click", (e) => {
+      if (!profileMenu.contains(e.target)) {
+        profileMenu.classList.remove("active");
+      }
+    });
+  </script>
+</body>
+</html>
